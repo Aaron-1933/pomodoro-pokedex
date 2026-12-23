@@ -1,0 +1,33 @@
+/* ---------- Reloj, saludo y frases ---------- */
+.hero {
+  text-align: center;
+  padding: 48px 24px;
+  margin-bottom: 24px;
+}
+.greeting {
+  text-transform: lowercase;
+  letter-spacing: .3em;
+  color: var(--muted);
+  font-size: .9rem;
+}
+.clock {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-size: clamp(3.5rem, 13vw, 7.5rem);
+  line-height: 1.1;
+  margin: 8px 0;
+  background: linear-gradient(180deg, #ffffff, var(--ice) 60%, var(--sky));
+  -webkit-background-clip: text; background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 22px rgba(111, 168, 255, .35));
+}
+.date { color: var(--muted); letter-spacing: .1em; }
+.quote {
+  margin-top: 22px;
+  font-style: italic;
+  color: var(--ice);
+  opacity: .85;
+  transition: opacity .8s;
+  min-height: 1.5em;
+}
+.quote.fade { opacity: 0; }

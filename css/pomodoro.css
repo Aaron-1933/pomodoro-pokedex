@@ -1,0 +1,22 @@
+/* ---------- Pomodoro ---------- */
+.focus { text-align: center; }
+.ring { position: relative; width: 150px; height: 150px; margin: 6px auto 16px; }
+.ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.track-ring { fill: none; stroke: rgba(168, 216, 255, .12); stroke-width: 6; }
+.prog-ring {
+  fill: none;
+  stroke: var(--sky);
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-dasharray: 326.7;
+  stroke-dashoffset: 0;
+  filter: drop-shadow(0 0 6px var(--sky));
+  transition: stroke-dashoffset 1s linear;
+}
+.ring span {
+  position: absolute; inset: 0;
+  display: grid; place-items: center;
+  font-family: "Space Mono", monospace;
+  font-size: 1.7rem;
+}
+.modes { display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; }

@@ -1,0 +1,82 @@
+/* ---------- Botones ---------- */
+.chip {
+  font: inherit; font-size: .85rem;
+  color: var(--text);
+  background: rgba(140, 180, 255, .08);
+  border: 1px solid var(--border);
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background .3s, border-color .3s, box-shadow .3s;
+}
+.chip:hover, .chip.active, .chip[aria-pressed="true"] {
+  background: rgba(111, 168, 255, .2);
+  border-color: rgba(168, 216, 255, .45);
+  box-shadow: 0 0 14px rgba(111, 168, 255, .25);
+}
+
+.btn {
+  font: inherit;
+  border: none; cursor: pointer;
+  color: var(--text);
+  display: grid; place-items: center;
+  transition: transform .2s, box-shadow .3s, background .3s;
+}
+.btn:active { transform: scale(.92); }
+.btn.ghost {
+  width: 40px; height: 40px;
+  background: transparent;
+  border-radius: 50%;
+  color: var(--muted);
+}
+.btn.ghost:hover { color: var(--ice); background: rgba(140, 180, 255, .1); }
+.btn.play {
+  width: 54px; height: 54px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--sky), var(--lav));
+  box-shadow: 0 0 24px rgba(111, 168, 255, .45);
+  font-size: 1.1rem;
+}
+.btn.play.small { width: 48px; height: 48px; }
+.btn.play:hover { box-shadow: 0 0 36px rgba(111, 168, 255, .7); }
+
+.controls { display: flex; align-items: center; gap: 10px; margin-top: 14px; }
+.controls.center { justify-content: center; }
+
+input[type="range"] {
+  flex: 1; min-width: 60px;
+  appearance: none; -webkit-appearance: none;
+  height: 4px;
+  border-radius: 4px;
+  background: rgba(168, 216, 255, .2);
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  background: var(--ice);
+  box-shadow: 0 0 10px var(--sky);
+  cursor: pointer;
+}
+input[type="range"]::-moz-range-thumb {
+  width: 14px; height: 14px; border: none;
+  border-radius: 50%;
+  background: var(--ice);
+  cursor: pointer;
+}
+
+/* ---------- Campos de texto ---------- */
+#todoInput, .field {
+  width: 100%;
+  font: inherit;
+  color: var(--text);
+  background: rgba(7, 11, 31, .4);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px 14px;
+  outline: none;
+  transition: border-color .3s, box-shadow .3s;
+}
+#todoInput::placeholder, .field::placeholder { color: var(--muted); }
+#todoInput:focus, .field:focus { border-color: var(--sky); box-shadow: 0 0 16px rgba(111, 168, 255, .25); }
